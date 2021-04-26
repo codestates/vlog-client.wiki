@@ -3,7 +3,7 @@
   - [Worklog](https://github.com/codestates/vlog-client/wiki/Worklog)
   - [Team Rule](https://github.com/codestates/vlog-client/wiki/Team-Rule)
 
-- [기획]
+- 기획
   - [Requirements](https://github.com/codestates/vlog-client/wiki/Requirements)
   - [DB Schema](https://github.com/codestates/vlog-client/wiki/DB-Schema)
   - [Prototype](https://github.com/codestates/vlog-client/wiki/Prototype)
