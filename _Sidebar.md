@@ -6,9 +6,7 @@
 - 기획
   - [Requirements](https://github.com/codestates/vlog-client/wiki/Requirements)
   - [DB Schema](https://github.com/codestates/vlog-client/wiki/DB-Schema)
-  - [Prototype](https://github.com/codestates/vlog-client/wiki/Prototype)
-  - [Wireframe](https://github.com/codestates/vlog-client/wiki/Wireframe)
   - [UI Design](https://github.com/codestates/vlog-client/wiki/UI-Design)
-  - [Final App View](https://github.com/codestates/vlog-client/wiki/Final-App-View)
   - [API](https://github.com/codestates/vlog-client/wiki/API)
   - [FlowChart](https://github.com/codestates/vlog-client/wiki/FlowChart)
+  - [Wireframe](https://github.com/codestates/vlog-client/wiki/Wireframe)
