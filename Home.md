@@ -1,1 +1,7 @@
-Welcome to the vlog-client wiki!
+# 프로젝트 소개:
+
+VLOG
+
+About
+4주 프로젝트인 MDN+을 진행하기 전 필요한 기술들을 연습하기 위해 기획한 Velog 클론 코딩 프로젝트입니다. 
+
