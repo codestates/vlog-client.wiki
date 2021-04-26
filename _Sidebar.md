@@ -1,1 +1,1 @@
-- [DB Schema]
+- [DB Schema](https://github.com/codestates/vlog-client/wiki/DB-Schema)
