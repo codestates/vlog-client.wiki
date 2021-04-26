@@ -12,6 +12,3 @@
   - [Final App View](https://github.com/codestates/vlog-client/wiki/Final-App-View)
   - [API](https://github.com/codestates/vlog-client/wiki/API)
   - [FlowChart](https://github.com/codestates/vlog-client/wiki/FlowChart)
-
-- [기술 레퍼런스](https://github.com/codestates/vlog-client/wiki/기술-레퍼런스)
-- [SideBar Guide Reference](https://github.com/codestates/vlog-client/wiki/SideBar-Guide-Reference)
