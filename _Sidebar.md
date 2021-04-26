@@ -1,7 +1,7 @@
 * [홈](https://github.com/codestates/vlog-client/wiki)
 * [팀]
- * [Worklog]
- * [Team Rule]
+  * [Worklog]
+  * [Team Rule]
 
 - [기획]
 - [Requirements]
