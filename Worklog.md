@@ -64,7 +64,9 @@ Basic
 <summary>문성석</summary>
 <div markdown="1">       
 
-😎숨겨진 내용😎
+Stack: Javascript, Typescript, React, Hooks, CSS
+Contributions
+Basic
 
 </div>
 </details>
