@@ -48,7 +48,13 @@ https 서버 구축,
 <summary>김준래</summary>
 <div markdown="1">       
 
-😎숨겨진 내용😎
+Position: Front-End
+<br> </br>
+Stack: Javascript, Typescript, React, Hooks, CSS
+Contributions
+Basic
+
+
 
 </div>
 </details>
