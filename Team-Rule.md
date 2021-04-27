@@ -1,4 +1,3 @@
-Team Rule
 
 # Team rule:
 
