@@ -1,0 +1,1 @@
+![](https://github.com/codestates/vlog-client/issues/13)
