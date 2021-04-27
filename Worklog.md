@@ -35,7 +35,10 @@ Position: Back-End
 Stack: NODE js, EXPRESS, MYSql, Sequelize, AWS
 <br> </br>
 Contributions
-
+데이터베이스 생성 및 연결,
+https 서버 구축,
+로그인, 로그아웃, 포스트 요청등에 대한 서버 처리
+토큰 인증방식 로그인 환경 구현 
 
 </div>
 </details>
