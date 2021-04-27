@@ -1,6 +1,11 @@
 # 어떤 일을 하였나요?
 
-조은길
+
+
+<details>
+<summary>조은길</summary>
+<div markdown="1">       
+
 
 Position: Back-End
 <br> </br>
@@ -17,3 +22,5 @@ Back
 로그인 기능
 회원가입 기능
 로그아웃 기능
+</div>
+</details>
