@@ -1,1 +1,1 @@
-![](https://github.com/codestates/vlog-client/issues/13)
+![](https://user-images.githubusercontent.com/76833627/116177872-8e80e900-a74f-11eb-9d4c-f4b0ff8a118a.jpg)
