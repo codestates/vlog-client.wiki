@@ -30,7 +30,12 @@ Back
 <summary>김승용</summary>
 <div markdown="1">       
 
-😎숨겨진 내용😎
+Position: Back-End
+<br> </br>
+Stack: NODE js, EXPRESS, MYSql, Sequelize, AWS
+<br> </br>
+Contributions
+
 
 </div>
 </details>
