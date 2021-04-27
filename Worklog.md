@@ -64,7 +64,10 @@ Basic
 <summary>문성석</summary>
 <div markdown="1">       
 
+Position: Front-End
+<br> </br>
 Stack: Javascript, Typescript, React, Hooks, CSS
+<br> </br>
 Contributions
 Basic
 
