@@ -1,7 +1,9 @@
 
 # Team rule:
 
-## Git, Code 관련 규칙
+### Git, Code 관련 규칙
+
+## 매일 아침 git pull로 코드 최신화 필수 !
 
 ### PR 형식
 [Client] / #88 / edit: readme
