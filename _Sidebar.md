@@ -10,3 +10,5 @@
   - [API](https://github.com/codestates/vlog-client/wiki/API)
   - [FlowChart](https://github.com/codestates/vlog-client/wiki/FlowChart)
   - [Wireframe](https://github.com/codestates/vlog-client/wiki/Wireframe)
+  - [Tech Stacks](https://github.com/codestates/vlog-client/wiki/Tech-Stacks)
+
