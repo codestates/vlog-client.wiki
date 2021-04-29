@@ -3,7 +3,7 @@
 ## VLOG
 => 💉 백신 이후의 세상을 꿈꾸다!! VLog!! 😉👍 
 
-![](file:///C:/Users/04209/Desktop/1234567.PNG)
+![1234567](https://user-images.githubusercontent.com/76875723/116516073-17428500-a908-11eb-971d-605c7a210965.PNG)
 
 ## About
 백신 이후에, 다시 한 번 여행 붐이 일어날 것을 대비한 플랫폼입니다.
