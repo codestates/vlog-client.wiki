@@ -1,2 +1,10 @@
 ## API
-![](https://user-images.githubusercontent.com/76833627/116193163-e1679a00-a769-11eb-9f5d-5ab0ceecd5ab.jpg)
+![](https://codestates-web.slack.com/files/U01K5TW5V8R/F020DF6542E/1.png)
+![](https://codestates-web.slack.com/files/U01K5TW5V8R/F020KKY4NAG/2.png)
+![](https://codestates-web.slack.com/files/U01K5TW5V8R/F0206MS5SNS/3.png)
+![](https://files.slack.com/files-pri/TR5603XSB-F020DMDTURZ/4.png)
+![]()
+![]()
+![]()
+![]()
+![]()
