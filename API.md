@@ -1,23 +1,23 @@
 ## API
 
-<img width="820" alt="1" src="https://user-images.githubusercontent.com/76520075/116516431-93d56380-a908-11eb-8747-a1d2f2492d9b.png">
-<img width="838" alt="2" src="https://user-images.githubusercontent.com/76520075/116516439-9637bd80-a908-11eb-853a-403e5fb5c458.png">
-<img width="819" alt="3" src="https://user-images.githubusercontent.com/76520075/116516444-9768ea80-a908-11eb-8d2f-3c31ce531fbd.png">
-<img width="794" alt="8" src="https://user-images.githubusercontent.com/76520075/116516447-98018100-a908-11eb-93ea-639d8030f7bd.png">
-<img width="815" alt="9" src="https://user-images.githubusercontent.com/76520075/116516453-989a1780-a908-11eb-813c-39d6a658cdc6.png">
-<img width="811" alt="10" src="https://user-images.githubusercontent.com/76520075/116516457-989a1780-a908-11eb-9198-46cfa0b9c724.png">
-<img width="792" alt="4" src="https://user-images.githubusercontent.com/76520075/116516458-9932ae00-a908-11eb-8177-29e650e27d0b.png">
-<img width="819" alt="11" src="https://user-images.githubusercontent.com/76520075/116516459-9932ae00-a908-11eb-95bb-94144b78fd85.png">
-<img width="821" alt="5" src="https://user-images.githubusercontent.com/76520075/116516460-99cb4480-a908-11eb-88d8-eb255edc2a01.png">
-<img width="867" alt="12" src="https://user-images.githubusercontent.com/76520075/116516463-99cb4480-a908-11eb-95e0-2b5b8b5cb17d.png">
-<img width="810" alt="6" src="https://user-images.githubusercontent.com/76520075/116516465-9a63db00-a908-11eb-80bc-407cfefe1228.png">
-<img width="873" alt="13" src="https://user-images.githubusercontent.com/76520075/116516467-9afc7180-a908-11eb-923b-3fbf2d3ad8f5.png">
-<img width="841" alt="7" src="https://user-images.githubusercontent.com/76520075/116516472-9afc7180-a908-11eb-8fab-d1196cbbd6c1.png">
-<img width="794" alt="14" src="https://user-images.githubusercontent.com/76520075/116516473-9b950800-a908-11eb-9984-a7a32c23e2ea.png">
-<img width="825" alt="15" src="https://user-images.githubusercontent.com/76520075/116516494-a059bc00-a908-11eb-9744-c49d1be2374b.png">
-<img width="839" alt="16" src="https://user-images.githubusercontent.com/76520075/116516497-a2237f80-a908-11eb-9f56-7ae3dd4d83dc.png">
-
-
+<img width="829" alt="스크린샷 2021-05-05 오후 9 08 32" src="https://user-images.githubusercontent.com/76520075/117139187-ea4e1080-ade6-11eb-9e73-3f480f8b397f.png">
+<img width="819" alt="스크린샷 2021-05-05 오후 9 08 38" src="https://user-images.githubusercontent.com/76520075/117138983-ab1fbf80-ade6-11eb-8167-8bc13d10f68b.png">
+<img width="841" alt="스크린샷 2021-05-05 오후 9 08 51" src="https://user-images.githubusercontent.com/76520075/117138995-ad821980-ade6-11eb-9155-ce13f674d637.png">
+<img width="796" alt="스크린샷 2021-05-05 오후 9 08 57" src="https://user-images.githubusercontent.com/76520075/117139010-b07d0a00-ade6-11eb-86b9-5de808e7024d.png">
+<img width="830" alt="스크린샷 2021-05-05 오후 9 09 08" src="https://user-images.githubusercontent.com/76520075/117139042-bd016280-ade6-11eb-9c85-80a7295e4caf.png">
+<img width="822" alt="스크린샷 2021-05-05 오후 9 09 13" src="https://user-images.githubusercontent.com/76520075/117139044-becb2600-ade6-11eb-97b5-585de2f80fa7.png">
+<img width="836" alt="스크린샷 2021-05-05 오후 9 09 19" src="https://user-images.githubusercontent.com/76520075/117139048-c094e980-ade6-11eb-8286-b880187b7cee.png">
+<img width="812" alt="스크린샷 2021-05-05 오후 9 09 27" src="https://user-images.githubusercontent.com/76520075/117139053-c12d8000-ade6-11eb-854e-3c681bb24abd.png">
+<img width="835" alt="스크린샷 2021-05-05 오후 9 09 34" src="https://user-images.githubusercontent.com/76520075/117139056-c1c61680-ade6-11eb-9663-91d01ee16412.png">
+<img width="821" alt="스크린샷 2021-05-05 오후 9 09 41" src="https://user-images.githubusercontent.com/76520075/117139058-c25ead00-ade6-11eb-9145-1aa91f1107dc.png">
+<img width="826" alt="스크린샷 2021-05-05 오후 9 09 49" src="https://user-images.githubusercontent.com/76520075/117139060-c2f74380-ade6-11eb-88f0-fb19c072f209.png">
+<img width="829" alt="스크린샷 2021-05-05 오후 9 09 55" src="https://user-images.githubusercontent.com/76520075/117139080-cab6e800-ade6-11eb-8c63-7d36b8b9ade6.png">
+<img width="811" alt="스크린샷 2021-05-05 오후 9 10 00" src="https://user-images.githubusercontent.com/76520075/117139088-cdb1d880-ade6-11eb-8830-79cb3ecc311b.png">
+<img width="818" alt="스크린샷 2021-05-05 오후 9 10 07" src="https://user-images.githubusercontent.com/76520075/117139090-ce4a6f00-ade6-11eb-86f5-bcae5d735cf8.png">
+<img width="828" alt="스크린샷 2021-05-05 오후 9 10 13" src="https://user-images.githubusercontent.com/76520075/117139095-cf7b9c00-ade6-11eb-951e-87a1197875be.png">
+<img width="826" alt="스크린샷 2021-05-05 오후 9 10 20" src="https://user-images.githubusercontent.com/76520075/117139099-d0143280-ade6-11eb-9416-554a0204d6bf.png">
+<img width="827" alt="스크린샷 2021-05-05 오후 9 10 53" src="https://user-images.githubusercontent.com/76520075/117139101-d0acc900-ade6-11eb-84a9-7c30dbf5bf53.png">
+<img width="843" alt="스크린샷 2021-05-05 오후 9 11 01" src="https://user-images.githubusercontent.com/76520075/117139104-d1455f80-ade6-11eb-9db0-0e575e8237f1.png">
 
 
 
